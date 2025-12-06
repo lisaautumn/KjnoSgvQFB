@@ -1,0 +1,13 @@
+```python
+import random
+
+options = ['Yes', 'No', 'Maybe']
+choice = random.choice(options)
+
+if choice == 'Yes':
+    print('Today is your lucky day!')
+elif choice == 'No':
+    print('Stay positive, better days are coming!')
+else:
+    print('Keep an open mind and see what happens.')
+```
